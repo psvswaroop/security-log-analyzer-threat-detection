@@ -1,0 +1,24 @@
+{
+    "project": "Security Log Analyzer and Threat Detection Dashboard",
+    "generated_at": "2026-12-13T09:44:12.312491+00:00",
+    "real_system_log_analysis": {
+        "total_log_lines": 5,
+        "password_failures": 3,
+        "pam_failures": 0,
+        "explicit_sudo_failed_attempts": 3,
+        "note": "Records may describe overlapping events."
+    },
+    "synthetic_test_log_analysis": {
+        "total_test_log_lines": 5,
+        "unique_source_ips": 1,
+        "alerts": [
+            {
+                "source_ip": "192.168.1.50",
+                "failed_attempts": 5,
+                "severity": "HIGH",
+                "message": "Possible SSH brute-force activity"
+            }
+        ],
+        "note": "This analysis uses synthetic test data. An alert does not confirm compromise."
+    }
+}
