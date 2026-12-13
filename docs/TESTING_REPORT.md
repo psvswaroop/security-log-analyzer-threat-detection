@@ -112,3 +112,27 @@ Both output files were verified through terminal commands.
 All five implemented automated test cases passed successfully.
 
 The results demonstrate that the current analyzer can identify configured SSH failure patterns, validate IPv4 addresses, generate alerts, and produce structured reports under the tested conditions.
+
+## Automated Unit Test Results
+
+The automated test suite was executed using Python's unittest framework.
+
+Command:
+`python3 -m unittest discover -s src -p 'test_*.py' -v`
+
+### Test cases
+
+| Test case | Expected result | Status |
+|---|---|---|
+| Five failed attempts generate HIGH alert | HIGH alert generated | PASS |
+| Four failed attempts generate no alert | No alert generated | PASS |
+| Invalid IP is not counted | Invalid IP ignored | PASS |
+| Multiple IPs analyzed separately | IPs analyzed independently | PASS |
+| No failed attempts generate no alert | No alert generated | PASS |
+
+**Total tests:** 5  
+**Passed:** 5  
+**Failed:** 0  
+
+All five automated tests passed.
+
